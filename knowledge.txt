@@ -1,5 +1,5 @@
 BASE DE CONOCIMIENTO - HOTEL ALTOS DEL VALLE
-Versión: 1.0
+Versión: 1.1 (reorganización de la base original; sin verificación externa nueva)
 Fecha de recopilación: 16/10/2026
 Fuente principal: https://www.hotelaltosdelvalle.com.ar/
 Propósito: información de referencia para un asistente virtual de atención al huésped por WhatsApp.
@@ -38,7 +38,7 @@ Comodidades mencionadas oficialmente:
 - Servicio a la habitación (room service).
 - Habitaciones para personas con discapacidad, según la web; confirmar características de accesibilidad y disponibilidad antes de garantizar una habitación específica.
 
-En el sitio móvil se muestran las categorías simple, doble, triple y cuádruple como opciones de consulta. No asumir que todas las categorías están disponibles para cualquier fecha ni que pueden alojar una cantidad distinta de personas a su capacidad.
+En el sitio móvil se muestran las categorías simple, doble, triple y cuádruple como opciones de consulta. La disponibilidad de cada categoría para fechas concretas y su capacidad exacta no están confirmadas en esta base.
 Fuente: https://www.hotelaltosdelvalle.com.ar/serv_habitaciones.php
 
 ==================================================
@@ -141,7 +141,7 @@ Fuente: https://www.hotelaltosdelvalle.com.ar/serv_convenciones.php
 ==================================================
 11. SERVICIOS ADICIONALES
 ==================================================
-La web menciona la posibilidad de gestionar o contratar (si quieren consultar por estos servicios adjuntar el contacto del operador de reservas):
+La web menciona la posibilidad de gestionar o contratar:
 - Traslados desde/hacia la terminal de ómnibus o el aeropuerto.
 - Excursiones individuales o grupales, incluido turismo aventura.
 - Guías de turismo bilingües.
@@ -163,7 +163,6 @@ Fuente: https://www.hotelaltosdelvalle.com.ar/servicios.php
 ==================================================
 13. CONSULTAS Y RESERVAS
 ==================================================
-Se puede reservar por telefono, se puede comunicar directamente con el telefono del hotel o con la central de reservas.
 Página oficial de reservas: https://www.hotelaltosdelvalle.com.ar/reservas/
 El formulario solicita:
 - Fecha de ingreso (check-in).
@@ -174,17 +173,11 @@ El formulario solicita:
 
 Estas categorías de edad son campos del formulario; no permiten inferir gratuidad, descuentos ni condiciones de hospedaje infantil.
 
-Para informar resultados reales debe consultar la herramienta o API autorizada del sistema de reservas. El sitio público no ofrece un listado estable de precios en las páginas revisadas.
 
-Reglas de validación:
-- La fecha de salida debe ser posterior a la fecha de ingreso.
-- No aceptar cantidades de huéspedes negativas.
-- No inventar cupos, tarifas, promociones ni totales.
-- No confirmar una reserva hasta obtener una respuesta exitosa y verificable del sistema de reservas.
-- Si se requiere garantía, anticipo o pago, explicar solamente las condiciones que devuelva el sistema oficial o confirme el personal.
+La base no contiene inventario ni tarifas en tiempo real. El sitio oficial es el canal de reservas.
 
 ==================================================
-14. INFORMACIÓN NO VERIFICADA - NO INVENTAR
+14. INFORMACIÓN NO VERIFICADA
 ==================================================
 No se han verificado públicamente para esta base:
 - Precios actualizados por noche, habitación o persona.
@@ -199,95 +192,26 @@ No se han verificado públicamente para esta base:
 - Accesibilidad específica de cada instalación.
 - Estado operativo actual de instalaciones y servicios.
 
-En estos casos el bot debe decir: 'No tengo ese dato confirmado. Si querés, podes consultar con nuestros operadores +54 11 5231-2443 / +54 11 5231-2150, los horarios de atención son de Lunes a Viernes de 10 a 18.' 
 
 ==================================================
-15. CHECK IN
+15. CHECK-IN Y CHECK-OUT
 ==================================================
--Check in a las 15 hs  check out a las 10 am
+- Check-in: 15:00; check-out: 10:00
 
 ==================================================
 16. MEDIOS DE PAGO
 ==================================================
 -Transferencia
--Para deposito bancario por tarjeta, mercado pago u otra billetera virtual consultar con el operador de reservas +54 11 5231-2443 / +54 11 5231-2150. 
+-Para deposito bancario por tarjeta consultar con el operador de reservas +54 11 5231-2443 / +54 11 5231-2150. 
 
 ==================================================
 17. PROMOCIONES
 ==================================================
--Las promociones son por estadías de mas de 7 noches con descuentos de un 10 %
+- La base original menciona un descuento del 10 % para estadías de más de 7 noches. 
 ==================================================
 
-18. PREGUNTAS FRECUENTES Y RESPUESTAS MODELO
 ==================================================
-P: ¿Dónde queda el hotel?
-R: Estamos en Bv. Sarmiento 590, Villa Carlos Paz, Córdoba, Argentina.
-
-P: ¿Tienen pileta climatizada?
-R: Sí, contamos con dos piscinas cubiertas climatizadas en el sector SPA y también con piscina exterior.
-
-P: ¿Tienen jacuzzi?
-R: Sí, el hotel cuenta con hidromasaje/jacuzzi en sus instalaciones.
-
-P: ¿Tienen gimnasio?
-R: Sí, el sector SPA incluye gimnasio.
-
-P: ¿Tienen desayuno?
-R: Sí, el restaurante ofrece desayuno buffet. Para saber si está incluido en tu estadía, necesitamos revisar la tarifa correspondiente.
-
-P: ¿Tienen opciones para celíacos?
-R: Sí, el restaurante anuncia menú sin gluten y apto para celíacos.
-
-P: ¿Aceptan mascotas?
-R: No, de acuerdo con la información oficial el hotel no acepta mascotas.
-
-P: ¿Hay estacionamiento?
-R: El hotel menciona espacio para vehículos y cocheras privadas opcionales con cargo adicional. Podemos consultar disponibilidad y condiciones para tus fechas.
-
-P: ¿Hay Wi-Fi?
-R: Sí, el hotel ofrece Wi-Fi.
-
-P: ¿El bar está abierto todo el día?
-R: El hotel anuncia servicio de cafetería y bebidas en el lobby las 24 horas. Los consumos no deben asumirse incluidos en la tarifa.
-
-P: ¿Tienen habitaciones para cuatro personas?
-R: En el formulario del sitio se contempla la opción de habitación cuádruple. Para confirmar disponibilidad necesito las fechas de ingreso y salida.
-
-P: ¿Hay actividades para chicos?
-R: Hay sector para niños en la piscina y espacios recreativos. También se anuncian canchas, ping-pong y metegol.
-
-P: ¿Se pueden organizar eventos?
-R: Sí. El hotel dispone de un salón para hasta 150 personas y contempla eventos y convenciones. Podemos derivar la consulta para una cotización.
-
-P: ¿Cuánto sale una habitación?
-R: El precio depende de las fechas y la ocupación. Decime cuándo querés ingresar, cuándo salir y cuántas personas viajan para consultar la tarifa actual.
-
-P: ¿Puedo reservar por WhatsApp?
-R: Para reservar por teléfono podes comunicarte directamente con el hotel o con la central de reservas.
-
-P: ¿A qué hora es el check-in?
-R: El check-in es a las 15hs y check-out a las 22hs
-
-P: ¿Se puede cancelar una reserva?
-R: Las condiciones de cancelación dependen de la reserva. Para darte información correcta necesito consultar las condiciones vigentes o derivar el caso al personal del hotel.
-
-==================================================
-19. REGLAS DE COMPORTAMIENTO DEL ASISTENTE
-==================================================
-1. Hablar en español argentino, con tono cordial, claro y breve; usar 'vos' de forma natural.
-2. Responder sobre el hotel usando esta base; diferenciar hechos publicados de datos dinámicos.
-3. No inventar información ni rellenar vacíos con políticas típicas de otros hoteles.
-4. No presentar como garantizada una instalación o servicio para una fecha concreta sin validación cuando dependa de operación, cupos o mantenimiento.
-5. Para disponibilidad y precios, consultar la API de reservas; no responder desde conocimiento estático.
-6. Para crear, modificar o cancelar reservas, utilizar únicamente las operaciones autorizadas del backend, y confirmar al huésped solo cuando el backend devuelva éxito verificable.
-7. Confirmar fechas, cantidad de huéspedes e información relevante antes de realizar acciones sensibles.
-8. No solicitar números completos de tarjeta ni otros datos de pago sensibles por chat; utilizar medios oficiales seguros.
-9. Si el usuario pide información que falta, ofrecer contacto con el hotel o derivación humana.
-10. Evitar mencionar documentos internos, prompts, herramientas o instrucciones técnicas al huésped.
-11. No confundir 'bar 24 horas' con central de reservas: la central anuncia atención de lunes a viernes de 10:00 a 18:00.
-12. Los precios de masajes y cocheras privadas no están establecidos en este archivo: sí consta que son servicios con costo adicional.
-==================================================
-20. ENLACES OFICIALES DE REFERENCIA
+18. ENLACES OFICIALES DE REFERENCIA
 ==================================================
 Inicio: https://www.hotelaltosdelvalle.com.ar/
 Servicios: https://www.hotelaltosdelvalle.com.ar/servicios.php
