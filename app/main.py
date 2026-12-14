@@ -116,6 +116,20 @@ def load_media_catalog(today: date | None = None) -> dict[str, list[dict]]:
         return {}
     if not isinstance(raw, dict):
         return {}
+    
+    logger.info(
+    "CATALOG PATH: %s",
+    MEDIA_CATALOG_FILE
+    )
+
+    logger.info(
+        "RAW CATALOG: %s",
+        {
+            category: len(assets)
+            for category, assets in raw.items()
+            if isinstance(assets, list)
+        }
+    )
 
     today = today or datetime.now(timezone(timedelta(hours=-3))).date()
     catalog = {}
@@ -152,6 +166,15 @@ def load_media_catalog(today: date | None = None) -> dict[str, list[dict]]:
             valid.append(asset)
         if valid:
             catalog[category] = valid
+
+    logger.info(
+    "VALIDATED CATALOG: %s",
+    {
+        category: len(assets)
+        for category, assets in catalog.items()
+    }
+    )
+
     return catalog
 
 
@@ -207,7 +230,8 @@ async def generate_answer(
             {"role": "user", "content": json.dumps(context, ensure_ascii=False)},
         ],
         response_format={"type": "json_object"},
-        max_tokens=450,
+        reasoning_effort="low",
+        max_tokens=1500,
     )
     content = response.choices[0].message.content
     if not content:
@@ -219,7 +243,7 @@ async def generate_answer(
     result.get("media_category"),
     result.get("media_type"),
     )
-    
+
     if not isinstance(result, dict):
         raise RuntimeError("Respuesta JSON invalida")
     answer = result.get("answer")

@@ -24,7 +24,7 @@ class Settings(BaseSettings):
     postgres_password: str
 
     openai_api_key: str
-    openai_model: str = "gpt-4o-mini"
+    openai_model: str = "gpt-6-luna"
 
     booking_url: str
 
