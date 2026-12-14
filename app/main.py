@@ -231,7 +231,7 @@ async def generate_answer(
         ],
         response_format={"type": "json_object"},
         reasoning_effort="low",
-        max_tokens=1500,
+        max_completion_tokens=1500,
     )
     content = response.choices[0].message.content
     if not content:
