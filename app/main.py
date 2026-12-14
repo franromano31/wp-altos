@@ -108,9 +108,11 @@ def local_media_path(asset: dict) -> Path | None:
 
 def load_media_catalog(today: date | None = None) -> dict[str, list[dict]]:
     try:
-        raw = json.loads(MEDIA_CATALOG_FILE.read_text(encoding="utf-8"))
+        raw = json.loads(
+            MEDIA_CATALOG_FILE.read_text(encoding="utf-8-sig")
+        )
     except (OSError, ValueError):
-        logger.warning("Catálogo multimedia no disponible")
+        logger.exception("Error cargando catálogo multimedia")
         return {}
     if not isinstance(raw, dict):
         return {}
@@ -173,6 +175,19 @@ async def generate_answer(
         category: sorted({asset["type"] for asset in assets})
         for category, assets in catalog.items()
     }
+    
+    logger.info("MEDIA CATALOG: %s", available)
+
+    logger.info(
+        "RATES FILE EXISTS: %s",
+        RATES_FILE.is_file()
+    )
+
+    logger.info(
+        "PDF EXISTS: %s",
+        (MEDIA_ROOT / "tarifas_2027.pdf").is_file()
+    )
+
     context = {
         "user_name": user_name,
         "is_first_message": not bool(history),
@@ -198,6 +213,13 @@ async def generate_answer(
     if not content:
         raise RuntimeError("OpenAI devolvio una respuesta vacia")
     result = json.loads(content)
+
+    logger.info(
+    "OPENAI MEDIA SELECTION: category=%s, type=%s",
+    result.get("media_category"),
+    result.get("media_type"),
+    )
+    
     if not isinstance(result, dict):
         raise RuntimeError("Respuesta JSON invalida")
     answer = result.get("answer")
