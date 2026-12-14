@@ -1,7 +1,7 @@
 BASE DE CONOCIMIENTO - HOTEL ALTOS DEL VALLE
-Versión: 1.1 (reorganización de la base original; sin verificación externa nueva)
+Versión: 1.3 (actualización comercial del 14/12/2026)
 Fecha de recopilación: 16/10/2026
-Fuente principal: https://www.hotelaltosdelvalle.com.ar/
+Fuentes: sitio oficial, información comercial del hotel del 10 y 14/12/2026 y documento Tarifas 2027.docx.
 Propósito: información de referencia para un asistente virtual de atención al huésped por WhatsApp.
 
 ==================================================
@@ -18,16 +18,20 @@ La web informa más de 1.000 m² cubiertos de espacios comunes y 1.500 m² de pa
 ==================================================
 Correo: info@hotelaltosdelvalle.com.ar
 Central de reservas: +54 11 5231-2443 / +54 11 5231-2150.
-Horario publicado de la central de reservas: lunes a viernes de 10:00 a 18:00 (hora argentina).
+Natalia, oficina de reservas: celular 11 2579-6240 (Argentina).
+Horario informado para Natalia: lunes a viernes de 10:30 a 18:00 (hora argentina).
+Habilitación de WhatsApp en ese celular: pendiente de confirmar.
+La oficina de reservas es un canal de atención y reserva además del sitio oficial. La central informa atención de lunes a viernes de 10:00 a 18:00 en el tarifario; el horario específico de Natalia es de 10:30 a 18:00.
 Teléfonos del hotel: +54 3541 486347 / +54 3541 486410.
 Formulario y datos de contacto: https://www.hotelaltosdelvalle.com.ar/contacto.php
 Ubicación: https://www.hotelaltosdelvalle.com.ar/ubicacion.php
-No se especifica en las páginas consultadas un horario general de atención de recepción; no confundirlo con el horario de la central de reservas.
+No consta el horario general de recepción. Para disponibilidad inmediata, los canales indicados por el hotel son el sitio oficial de reservas y los teléfonos del hotel.
 
 ==================================================
 3. HABITACIONES
 ==================================================
 Comodidades mencionadas oficialmente:
+- Hay habitaciones con vista a la piscina. La vista se solicita al efectuar la reserva y está sujeta a disponibilidad.
 - Camas tipo sommier.
 - Aire acondicionado y calefacción individuales.
 - Cofre de seguridad.
@@ -51,7 +55,10 @@ Fuente: https://www.hotelaltosdelvalle.com.ar/serv_habitaciones.php
 - Vista panorámica desde el restaurante.
 - Aire acondicionado y calefacción central.
 
-IMPORTANTE: La existencia de desayuno y cena NO confirma que estén incluidos en todas las tarifas. Consultar la tarifa o plan de alojamiento del huésped.
+- No está permitido ingresar con comida comprada fuera del establecimiento, según el feedback del hotel.
+- Menús especiales confirmados: celíacos (sin TACC), vegetariano y sin lactosa. También hay alternativas para otras necesidades alimentarias, por ejemplo menú bajo sodio. No consta menú vegano específico.
+- El desayuno buffet está incluido en todas las tarifas.
+- Cena con servicio de media carta: entrada de mesa buffet con 20 platos a elección entre fríos y calientes, plato principal y postre. No incluye bebidas. La inclusión de cena depende del régimen contratado.
 Para alergias, celiaquía o restricciones específicas, sugerir confirmar directamente los procedimientos de preparación y prevención de contaminación cruzada con el hotel. No garantizar ausencia total de trazas.
 Fuente: https://www.hotelaltosdelvalle.com.ar/serv_restaurante.php
 
@@ -84,15 +91,16 @@ Instalaciones anunciadas:
 - Toallones a disposición.
 - Acceso al sector SPA desde la zona de habitaciones, según la web.
 
-Tratamientos de masajes publicados:
-- Relax completo / descontracturante: 45 minutos.
-- Masaje reductor: 60 minutos.
-- Masaje con piedras calientes: 45 minutos.
-- Fangoterapia: 60 minutos.
-- Drenaje linfático manual: 60 minutos.
-
-El servicio de masajista es OPCIONAL y tiene COSTO ADICIONAL.
-No hay tarifas vigentes de tratamientos verificadas en la web consultada. Confirmar precios, turnos, disponibilidad y requisitos de acceso con el hotel.
+Tratamientos informados por el hotel el 14/12/2026:
+- Masajes descontracturantes: orientados a aliviar la sensación de tensión muscular.
+- Facial: tratamiento de cuidado facial.
+- Drenaje: técnica manual de movimientos suaves.
+- Reiki y equilibrio de chakras: práctica de bienestar y relajación, sin prometer beneficios médicos.
+Las descripciones son orientativas; duración, modalidad y turnos se consultan con la terapeuta.
+Precio orientativo informado: desde $35.000 ARS aproximadamente, según el servicio. No es un precio fijo ni una cotización vigente garantizada.
+Terapeuta Romina: 03541555830 (número tal como fue proporcionado por el hotel). No consta horario ni confirmación de WhatsApp.
+El servicio de masajista es opcional y tiene costo adicional.
+Horario de uso de las piscinas cubiertas climatizadas: 09:00 a 19:00.
 Fuente: https://www.hotelaltosdelvalle.com.ar/serv_spa.php
 
 ==================================================
@@ -122,10 +130,8 @@ Fuente: https://www.hotelaltosdelvalle.com.ar/serv_lobby.php
 ==================================================
 9. ESTACIONAMIENTO
 ==================================================
-El hotel menciona espacio descubierto para guardar vehículos.
-También ofrece cocheras privadas propias, fijas y semicubiertas, como servicio opcional CON COSTO ADICIONAL.
-La página general utiliza el término 'cubiertas' y la página específica 'semicubiertas'; para evitar contradicciones, describirlas como cocheras privadas y pedir confirmación de sus características exactas.
-No asumir que el estacionamiento descubierto es gratuito ni que cualquiera de las opciones tiene cupo asegurado.
+El espacio guarda coche descubierto está incluido sin cargo en la tarifa, según Tarifas 2027.
+Cocheras privadas fijas semicubiertas: opcionales, con cargo adicional. Tarifa publicada: $10.000 ARS por día, en efectivo al ingreso. Garantía de $20.000 ARS por pérdida o daño del control, reintegrable al final de la estadía según las condiciones del hotel. Valores sujetos a modificación; confirmar vigencia y disponibilidad.
 Fuente: https://www.hotelaltosdelvalle.com.ar/serv_cocheras.php
 Fuente complementaria: https://www.hotelaltosdelvalle.com.ar/servicios.php
 
@@ -171,43 +177,48 @@ El formulario solicita:
 - Cantidad de menores hasta 9 años.
 - Cantidad de menores hasta 2 años.
 
-Estas categorías de edad son campos del formulario; no permiten inferir gratuidad, descuentos ni condiciones de hospedaje infantil.
-
-
-La base no contiene inventario ni tarifas en tiempo real. El sitio oficial es el canal de reservas.
+Edades y condiciones confirmadas:
+- Menores de 3 años: no abonan y no tienen servicios incluidos.
+- De 3 a 9 años inclusive: tarifa de menor publicada para el régimen y período correspondientes. El importe publicado equivale al 50 % de la tarifa doble de adulto, no al 50 % de todas las categorías.
+- Desde los 10 años cumplidos: tarifa de adulto.
+- Departamentos de 4 a 6 personas: dos habitaciones y un baño; el tarifario indica que todos abonan como adultos. La aplicación de esta regla a menores de 3 años requiere confirmación directa con Natalia.
+La base no contiene inventario ni tarifas en tiempo real.
+Canales de reserva: sitio oficial y Natalia (celular y horario de la sección 2).
+Disponibilidad inmediata: sitio oficial de reservas o teléfonos del hotel.
+Tarifario 2027: consultar la sección de tarifas vigente que agrega el backend, si está disponible. Todos los importes están sujetos a modificación sin previo aviso.
 
 ==================================================
 14. INFORMACIÓN NO VERIFICADA
 ==================================================
-No se han verificado públicamente para esta base:
-- Precios actualizados por noche, habitación o persona.
-- Disponibilidad en fechas específicas.
-- Política de cancelación, reintegros, anticipos o cambios.
-- Tarifas infantiles o gratuidad de menores.
-- Si desayuno, cena, SPA o estacionamiento están incluidos en una reserva concreta.
-- Horarios de piscinas, restaurante o gimnasio.
+Información no confirmada o dinámica:
+- Disponibilidad, cotización final y vigencia efectiva de precios para fechas concretas.
+- Inclusión de cena o SPA en una reserva concreta, según el régimen contratado.
+- Horarios de piscina exterior, restaurante o gimnasio.
+- Duración exacta, precio final y turnos de tratamientos de Romina.
 - Acceso al SPA o piscina para visitantes externos.
 - Disponibilidad de cunas, camas extras o habitaciones comunicadas.
 - Política de visitas, early check-in o late check-out.
 - Accesibilidad específica de cada instalación.
 - Estado operativo actual de instalaciones y servicios.
-
+- WhatsApp de Natalia y Romina (no confirmado).
 
 ==================================================
 15. CHECK-IN Y CHECK-OUT
 ==================================================
-- Check-in: 15:00; check-out: 10:00
+- Check-in: a partir de las 14:00.
+- Check-out: luego del desayuno, a las 10:00.
+Fuente: Tarifas 2027.
 
 ==================================================
 16. MEDIOS DE PAGO
 ==================================================
--Transferencia
--Para deposito bancario por tarjeta consultar con el operador de reservas +54 11 5231-2443 / +54 11 5231-2150. 
+- Transferencia bancaria (base anterior). Para otros medios y datos de pago, consultar a Natalia.
+- Según Tarifas 2027: las tarifas pueden modificarse sin previo aviso. Una seña del 50 % confirma el lugar, no el precio. Solo el pago total (100 %) congela la tarifa. No implica que el bot pueda verificar pagos o reservas. 
 
 ==================================================
 17. PROMOCIONES
 ==================================================
-- La base original menciona un descuento del 10 % para estadías de más de 7 noches. 
+- La base original menciona un descuento del 10 % para estadías de más de 7 noches. Vigencia y condiciones pendientes de confirmación con el hotel.
 ==================================================
 
 ==================================================
@@ -227,4 +238,15 @@ Ubicación: https://www.hotelaltosdelvalle.com.ar/ubicacion.php
 Reservas: https://www.hotelaltosdelvalle.com.ar/reservas/
 Contacto: https://www.hotelaltosdelvalle.com.ar/contacto.php
 
-NOTA DE MANTENIMIENTO: Información extraída de páginas oficiales consultadas el 16/10/2026. Es una base documental, no una fuente de inventario, tarifas ni estado operativo en tiempo real. Revalidar periódicamente los servicios, teléfonos, horarios y políticas directamente con el hotel.
+==================================================
+19. POLÍTICAS GENERALES DE CANCELACIÓN Y NO SHOW
+==================================================
+Fuente: Tarifas 2027. Para aplicar estas condiciones a una reserva concreta, contactar a Natalia.
+- 45 días de anticipación: devolución del monto depositado (el documento no explicita qué sucede con más de 45 días).
+- Entre 44 y 30 días: penalidad del 50 % del total de la estadía depositado; el 50 % restante podrá aplicarse a futuras estadías dentro de 6 meses.
+- Entre 29 y 15 días: penalidad del 75 % del total de la estadía depositado; el 25 % restante podrá aplicarse a futuras estadías dentro de 6 meses.
+- Entre 14 días y la fecha de ingreso: penalidad del 100 % del total de la estadía depositado, sin crédito para futuras estadías.
+- Devoluciones: dentro de los 15 días posteriores a la cancelación.
+- No show: si los pasajeros no se presentan el día de ingreso y no avisan que llegarán tarde, la habitación se mantiene solo el primer día. Se da de baja al segundo día, sin derecho a utilizarla los días posteriores.
+
+NOTA DE MANTENIMIENTO: Información extraída de páginas oficiales consultadas el 16/10/2026 y del feedback comercial de diciembre de 2026. Es una base documental, no una fuente de inventario, tarifas ni estado operativo en tiempo real. Revalidar periódicamente los servicios, teléfonos, horarios y políticas directamente con el hotel.
