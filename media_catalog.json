@@ -1,22 +1,71 @@
 {
-  "hotel": [],
-  "habitaciones": [],
-  "vista_piscina": [],
-  "piscina": [],
-  "piscina_climatizada": [],
-  "spa": [],
-  "gimnasio": [],
-  "restaurante": [],
-  "recreacion": [],
-  "estacionamiento": [],
-  "eventos": [],
-  "tarifario": [
-    {
-      "type": "document",
-      "path": "media/tarifas_2027.pdf",
-      "filename": "Tarifas 2027.pdf",
-      "valid_from": "2026-12-14",
-      "valid_until": "2027-04-30"
-    }
-  ]
+    "hotel": [
+        {
+            "type": "image",
+            "link": "https://wp-altos-production.up.railway.app/media/frente.jpg"
+        },
+        {
+            "type": "image",
+            "link": "https://wp-altos-production.up.railway.app/media/pileta1.jpg"
+        },
+        {
+            "type": "image",
+            "link": "https://wp-altos-production.up.railway.app/media/comedor.jpg"
+        }
+    ],
+    "habitaciones": [],
+    "vista_piscina": [],
+    "piscina": [
+        {
+            "type": "image",
+            "link": "https://wp-altos-production.up.railway.app/media/pileta1.jpg"
+        },
+        {
+            "type": "image",
+            "link": "https://wp-altos-production.up.railway.app/media/pileta2.jpg"
+        },
+        {
+            "type": "image",
+            "link": "https://wp-altos-production.up.railway.app/media/pileta3.jpg"
+        },
+        {
+            "type": "image",
+            "link": "https://wp-altos-production.up.railway.app/media/pileta4.jpg"
+        }
+    ],
+    "piscina_climatizada": [],
+    "spa": [
+        {
+            "type": "image",
+            "link": "https://wp-altos-production.up.railway.app/media/spa1.jpg"
+        },
+        {
+            "type": "image",
+            "link": "https://wp-altos-production.up.railway.app/media/spa2.jpg"
+        }
+    ],
+    "gimnasio": [
+        {
+            "type": "image",
+            "link": "https://wp-altos-production.up.railway.app/media/gim1.jpg"
+        }
+    ],
+    "restaurante": [
+        {
+            "type": "image",
+            "link": "https://wp-altos-production.up.railway.app/media/comedor.jpg"
+        }
+    ],
+    "recreacion": [],
+    "estacionamiento": [],
+    "eventos": [],
+    "tarifario": [
+        {
+            "type": "document",
+            "path": "media/tarifas_2027.pdf",
+            "filename": "Tarifas 2027.pdf",
+            "valid_from": "2026-12-14",
+            "valid_until": "2027-04-30"
+        }
+    ]
 }
