@@ -191,16 +191,10 @@ Tarifario 2027: consultar la sección de tarifas vigente que agrega el backend, 
 14. INFORMACIÓN NO VERIFICADA
 ==================================================
 Información no confirmada o dinámica:
-- Disponibilidad, cotización final y vigencia efectiva de precios para fechas concretas.
-- Inclusión de cena o SPA en una reserva concreta, según el régimen contratado.
-- Horarios de piscina exterior, restaurante o gimnasio.
-- Duración exacta, precio final y turnos de tratamientos de Romina.
 - Acceso al SPA o piscina para visitantes externos.
 - Disponibilidad de cunas, camas extras o habitaciones comunicadas.
 - Política de visitas, early check-in o late check-out.
-- Accesibilidad específica de cada instalación.
-- Estado operativo actual de instalaciones y servicios.
-- WhatsApp de Natalia y Romina (no confirmado).
+
 
 ==================================================
 15. CHECK-IN Y CHECK-OUT
@@ -218,7 +212,7 @@ Fuente: Tarifas 2027.
 ==================================================
 17. PROMOCIONES
 ==================================================
-- La base original menciona un descuento del 10 % para estadías de más de 7 noches. Vigencia y condiciones pendientes de confirmación con el hotel.
+-  descuento del 10 % para estadías de más de 5 noches.
 ==================================================
 
 ==================================================
